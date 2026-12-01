@@ -1,2 +1,3 @@
-# kopi-senja
-Landing page kedai kopi Kopi Senja built with Next.js 15, React 19, TypeScript
+# Generated app
+
+This workspace was created by EXELYN AI. Edit files through the chat or connect GitHub to push them.
