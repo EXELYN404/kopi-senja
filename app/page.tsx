@@ -163,6 +163,24 @@ export default function Home() {
         </ul>
       </section>
 
+      <section id="lokasi" className="section">
+        <h2>Lokasi</h2>
+        <div className="glass">
+          <iframe
+            width="100%"
+            height="250"
+            style={{ border: 0, borderRadius: 12 }}
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d3965.805865011247!2x!3f!4f!5i0!6i10!2m3!1e1!2e1!3e4!4v..."
+          ></iframe>
+          <address>
+            Jl. Melati No. 18, Yogyakarta<br />
+            Setiap hari 07.00 – 23.00
+          </address>
+        </div>
+      </section>
+
       <footer id="lokasi" className="footer">
         <div>
           <h2>Kunjungi kami</h2>
